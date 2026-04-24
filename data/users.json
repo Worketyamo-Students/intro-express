@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Ghislain",
+    "role": "admin"
+  },
+  {
+    "id": 2,
+    "name": "Lefa",
+    "role": "user"
+  },
+  {
+    "id": 3,
+    "name": "Jackson",
+    "role": "user"
+  },
+  {
+    "name": "Papa wemba",
+    "role": "user",
+    "id": 4
+  },
+  {
+    "name": "Papeleon",
+    "role": "user",
+    "id": 5
+  },
+  {
+    "name": "Paul biya",
+    "role": "user",
+    "id": 6
+  },
+  {
+    "name": "Paul biya",
+    "role": "user",
+    "id": 7
+  },
+  {
+    "name": "Maxime",
+    "role": "admin",
+    "id": 8
+  }
+]
